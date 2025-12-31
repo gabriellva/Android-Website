@@ -1,5 +1,3 @@
-Aqui está o conteúdo completo para o seu arquivo README.md, formatado para que você possa copiar e colar diretamente no seu repositório.
-
 PROJETO: A ORIGEM DO ANDROID
 Este projeto é um site informativo que explora a história do sistema operacional Android, desde os primeiros conceitos visuais criados por Dan Morrill até o desenvolvimento da identidade visual definitiva por Irina Blok.
 
